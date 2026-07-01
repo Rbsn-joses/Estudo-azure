@@ -1,0 +1,13 @@
+| Produto / Ferramenta | Camada de Atuação | Subproduto / Serviço | Para que é usado | Como é usado | Licença típica | Integração On-Premises | Integração Provedores Externos | Multi-Região | Acesso Temporário |
+|----------------------|-------------------|----------------------|------------------|--------------|----------------|-------------------------|-------------------------------|--------------|-------------------|
+| Azure Automation | Automação Operacional | Runbooks, Jobs, Update Management | Automatizar tarefas administrativas | Executar scripts PowerShell/Python para manutenção e operação | Cobrança por execução e tempo | Sim | Não | Sim | Sim |
+| Azure Functions | Serverless / Automação por Evento | Functions, Durable Functions | Executar código automaticamente | Rodar funções acionadas por eventos, APIs, filas ou timers | Consumption, Premium | Sim | Sim | Sim | Não |
+| Azure Logic Apps | Workflow / Integração | Connectors, Workflows | Automatizar processos entre sistemas | Criar fluxos visuais integrando serviços Azure e externos | Consumo por execução | Sim | Sim | Sim | Não |
+| Azure DevOps | CI/CD e DevOps | Pipelines, Boards, Repos | Automatizar entrega de software | Criar pipelines de build, testes e deploy | Gratuito + planos pagos | Sim | Sim | Sim | Não |
+| GitHub Actions | CI/CD | Workflows, Actions | Automatizar desenvolvimento | Executar pipelines integrados ao GitHub | Gratuito + consumo | Sim | Sim | Sim | Não |
+| ARM Templates | Infraestrutura como Código | JSON Templates | Provisionar recursos Azure | Criar infraestrutura declarativa | Gratuito | Sim | Não | Sim | Não |
+| Azure Bicep | Infraestrutura como Código | Modules, Templates | Simplificar ARM Templates | Criar infraestrutura Azure usando linguagem declarativa | Gratuito | Sim | Não | Sim | Não |
+| Terraform | Infraestrutura como Código Multicloud | Providers, Modules | Automatizar infraestrutura | Criar recursos Azure e outros provedores usando código | Open Source / Enterprise | Sim | Sim | Sim | Não |
+| Azure CLI | Automação por Linha de Comando | Scripts CLI | Administrar Azure via comandos | Automatizar operações usando Bash ou PowerShell | Gratuito | Sim | Não | Sim | Não |
+| Azure PowerShell | Automação Administrativa | Cmdlets | Administrar recursos Azure | Executar comandos e scripts administrativos | Gratuito | Sim | Não | Sim | Não |
+| Azure Resource Graph | Consulta e Inventário | KQL Queries | Consultar recursos em escala | Pesquisar recursos Azure em múltiplas subscriptions | Gratuito | Não | Não | Sim | Não |

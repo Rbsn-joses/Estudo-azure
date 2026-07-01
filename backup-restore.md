@@ -1,0 +1,9 @@
+| Produto / Ferramenta | Camada de Atuação | Subproduto / Serviço | Para que é usado | Como é usado | Licença típica | Integração On-Premises | Integração Provedores Externos | Multi-Região | Acesso Temporário |
+|----------------------|-------------------|----------------------|------------------|--------------|----------------|-------------------------|-------------------------------|--------------|-------------------|
+| Azure Backup | Backup e Recuperação | Recovery Services Vault, Backup Vault | Proteger dados e workloads | Criar backups de VMs, bancos, arquivos e aplicações | Cobrança por instância protegida + armazenamento | Sim | Não | Sim (Cross Region Restore) | Não |
+| Azure Site Recovery (ASR) | Disaster Recovery | Replication, Failover, Recovery Plans | Recuperar ambientes completos | Replicar VMs para outra região e executar failover | Cobrança por instância protegida | Sim | Sim | **Sim (Global)** | Sim |
+| Recovery Services Vault | Cofre de Backup | Backup, ASR, Policies | Armazenar backups e configurações de recuperação | Centralizar backups e políticas | Gratuito (armazenamento cobrado) | Sim | Não | Regional | Não |
+| Azure Backup Center | Gerenciamento de Backup | Monitoring, Policies, Reports | Gerenciar backups em escala | Visualizar e administrar backups centralizados | Gratuito | Sim | Não | Sim | Não |
+| Azure Blob Soft Delete | Proteção de Dados | Blob Recovery | Recuperar arquivos apagados | Restaurar blobs removidos dentro do período configurado | Cobrança de armazenamento | Não | Sim | Sim | Não |
+| Azure Storage Versioning | Proteção de Dados | Blob Versions | Recuperar versões anteriores de arquivos | Manter histórico de alterações | Cobrança de armazenamento | Não | Sim | Sim | Não |
+| Azure Archive Storage | Retenção de Longo Prazo | Archive Tier | Armazenar dados frios | Guardar backups e arquivos por longo período com baixo custo | Pay-as-you-go | Sim | Sim | Sim | Não |
